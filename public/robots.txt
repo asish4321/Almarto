@@ -1,2 +1,13 @@
 User-agent: *
 Allow: /
+
+# Block admin and auth routes from indexing
+Disallow: /admin/
+Disallow: /almarto_admin/
+Disallow: /api/
+Disallow: /account/
+Disallow: /cart/
+Disallow: /checkout/
+Disallow: /auth/
+
+Sitemap: https://almartoo.vercel.app/sitemap.xml
